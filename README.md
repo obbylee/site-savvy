@@ -1,36 +1,75 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🧠 Site Savvy — RAG Chat Example (Next.js)
 
-## Getting Started
+> ⚠️ **Note**: This is a personal learning project, based on the [Upstash RAG Chat SDK](https://github.com/upstash/rag-chat). I'm using this to explore how to build AI chatbots that can interact with website content using RAG (Retrieval-Augmented Generation) techniques.
 
-First, run the development server:
+This is a minimal example of using [Upstash RAG Chat SDK](https://github.com/upstash/rag-chat) to build an AI chatbot that can chat with your website content using Retrieval-Augmented Generation (RAG).
+
+Built with:
+
+- [Next.js 14](https://nextjs.org/)
+- [Upstash RAG Chat SDK](https://github.com/upstash/rag-chat)
+- [Upstash Vector & Redis](https://upstash.com/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [@nextui-org/react](https://nextui.org/)
+
+---
+
+## 🚀 Features
+
+- Chat UI with streaming AI responses
+- RAG-based context from website content
+- Persistent chat history using Upstash Redis
+- Fast vector search with Upstash Vector
+- Fully styled using Tailwind & NextUI
+
+---
+
+## 🛠️ Getting Started
+
+### 1. Clone the repo
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/obbylee/site-savvy.git
+cd site-savvy
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Install dependencies
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+bun install
+#or
+npm install
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 3.Set up environment variables
 
-## Learn More
+```env
+UPSTASH_VECTOR_REST_URL="https://your-vector-db-url.upstash.io"
+UPSTASH_VECTOR_REST_TOKEN="your-vector-db-token"
 
-To learn more about Next.js, take a look at the following resources:
+UPSTASH_REDIS_REST_URL="https://your-redis-url.upstash.io"
+UPSTASH_REDIS_REST_TOKEN="your-redis-token"
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+QSTASH_TOKEN="your-qstash-token-if-used"
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### 4. Run the dev server
 
-## Deploy on Vercel
+```bash
+bun dev
+#or
+npm run dev
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Visit http://localhost:3000
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### 🧩 Tech Stack
+
+| Tech           | Description                     |
+| -------------- | ------------------------------- |
+| Next.js        | React framework with App Router |
+| Upstash Vector | Stores and retrieves embeddings |
+| Upstash Redis  | Stores chat history             |
+| OpenAI API     | Generates responses using LLM   |
+| Tailwind CSS   | Utility-first styling           |
+| NextUI         | React component library         |
